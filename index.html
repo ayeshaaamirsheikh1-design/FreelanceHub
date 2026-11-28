@@ -92,15 +92,97 @@
             <!-- Freelancers content goes here -->
         </section>
 
-        <!-- Process Steps (Person 3) -->
-        <section id="process-steps" class="container">
-            <!-- Process steps go here -->
-        </section>
+                <!-- ===== Person 3 ===== -->
 
-        <!-- Client vs Freelancer (Person 3) -->
-        <section id="client-freelancer" class="container">
-            <!-- Client vs freelancer cards go here -->
-        </section>
+<section id="process-steps" class="how" aria-labelledby="how-title">
+  <div class="p3-container">
+    <h2 id="how-title" class="p3-title">How FreelanceHub works</h2>
+    <p class="p3-lead">From posting a job to paying for finished work, in four steps.</p>
+
+    <div class="accordion" data-accordion>
+      <div class="acc-item is-open">
+        <h3>
+          <button class="acc-trigger" id="acc-btn-1" aria-expanded="true" aria-controls="acc-panel-1">
+            <span class="acc-num">1</span>
+            <span class="acc-label">Post your project</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="acc-panel-1" role="region" aria-labelledby="acc-btn-1">
+          <div class="acc-inner"><p>Describe what you need, set a budget, and pick a deadline. It takes about five minutes and it's free.</p></div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3>
+          <button class="acc-trigger" id="acc-btn-2" aria-expanded="false" aria-controls="acc-panel-2">
+            <span class="acc-num">2</span>
+            <span class="acc-label">Review proposals</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="acc-panel-2" role="region" aria-labelledby="acc-btn-2">
+          <div class="acc-inner"><p>Freelancers send offers. Compare portfolios, ratings, and prices, then message the ones you like.</p></div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3>
+          <button class="acc-trigger" id="acc-btn-3" aria-expanded="false" aria-controls="acc-panel-3">
+            <span class="acc-num">3</span>
+            <span class="acc-label">Hire and collaborate</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="acc-panel-3" role="region" aria-labelledby="acc-btn-3">
+          <div class="acc-inner"><p>Choose your freelancer, agree on milestones, and share files and feedback in one workspace.</p></div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3>
+          <button class="acc-trigger" id="acc-btn-4" aria-expanded="false" aria-controls="acc-panel-4">
+            <span class="acc-num">4</span>
+            <span class="acc-label">Approve and pay</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="acc-panel-4" role="region" aria-labelledby="acc-btn-4">
+          <div class="acc-inner"><p>Payment is held until you approve the work. Release it when you're happy, then leave a review.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="client-freelancer" class="audience" aria-labelledby="aud-title">
+  <div class="p3-container">
+    <h2 id="aud-title" class="p3-title">Two ways to use FreelanceHub</h2>
+    <div class="aud-grid">
+      <article class="aud-card aud-client">
+        <h3>I need work done</h3>
+        <p>Find skilled people for one-off tasks or long-term projects, and pay only when you approve the result.</p>
+        <ul>
+          <li>Post a project for free</li>
+          <li>Get proposals within hours</li>
+          <li>Pay securely by milestone</li>
+        </ul>
+        <a class="p3-btn p3-btn-solid" href="#">Hire a freelancer</a>
+      </article>
+
+      <article class="aud-card aud-freelancer">
+        <h3>I want to find work</h3>
+        <p>Build a profile, bid on projects that fit your skills, and get paid on time for what you deliver.</p>
+        <ul>
+          <li>Create a profile in minutes</li>
+          <li>Choose the projects you want</li>
+          <li>Keep what you earn, minus a small fee</li>
+        </ul>
+        <a class="p3-btn p3-btn-outline" href="#">Start freelancing</a>
+      </article>
+    </div>
+  </div>
+</section>
         
         <!-- Image Cluster & Stats (Person 4) -->
         <section id="stats" class="container">
