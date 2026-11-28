@@ -1,4 +1,9 @@
-/* Person 3: How It Works + Client vs. Freelancer */
+/* Person 3: How It Works + Client vs. Freelancer
+   Styled to match Person 1's hero: indigo primary, navy text, gray secondary text,
+   10px rounded buttons, light indigo tints.
+   All selectors are prefixed (.how, .acc-, .audience, .aud-, .p3-) to avoid clashing with teammates.
+   If Person 1 defines CSS variables in :root (e.g. --primary), those win over the fallbacks below.
+   TODO: compare the fallback hex values with the ones in styles.css and adjust if they differ. */
 
 .how, .audience {
   --p3-primary: var(--primary, #4f46e5);
@@ -11,7 +16,7 @@
   --p3-radius: 10px;
   font-family: inherit;
   color: var(--p3-ink);
-  padding: 96px 0;
+  padding: 80px 0;
 }
 
 .p3-container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
@@ -70,7 +75,7 @@
 
 .aud-card {
   display: flex; flex-direction: column; padding: 40px;
-  border-radius: 20px; min-height: 380px;
+  border: 1px solid transparent; border-radius: 20px; min-height: 380px;
 }
 .aud-card h3 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 12px; }
 .aud-card p { margin: 0 0 20px; line-height: 1.6; max-width: 44ch; }
@@ -81,7 +86,7 @@
 
 .aud-client { background: var(--p3-primary); color: #fff; }
 .aud-client p { color: rgba(255,255,255,.85); }
-.aud-freelancer { background: #fff; border: 1px solid var(--p3-line); }
+.aud-freelancer { background: #fff; border-color: var(--p3-line); }
 .aud-freelancer p { color: var(--p3-muted); }
 .aud-freelancer li::before { color: var(--p3-primary); }
 
