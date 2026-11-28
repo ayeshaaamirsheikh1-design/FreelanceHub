@@ -15,25 +15,29 @@
     <header class="navbar">
         <div class="container">
             <div class="nav-left">
-                <div class="logo">
+                <a href="#hero" class="logo" id="brand-logo">
                     <span class="logo-icon">FH</span>
                     <span class="logo-text">FreelanceHub</span>
-                </div>
+                </a>
             </div>
             
             <nav class="nav-links" id="nav-links">
-                <a href="#">Find Talent</a>
-                <a href="#">Find Work</a>
-                <a href="#">Why Us</a>
-                <a href="#">Enterprise</a>
+                <a href="#hero" data-nav="talent">Find Talent</a>
+                <a href="#hero" data-nav="work">Find Work</a>
+                <a href="#process-steps" data-nav="why-us">Why Us</a>
+                <a href="#enterprise" data-nav="enterprise">Enterprise</a>
+                <div class="mobile-auth-links">
+                    <a href="#login" class="btn-login" data-auth="login">Log In</a>
+                    <a href="#signup" class="btn-signup" data-auth="signup">Sign Up Free</a>
+                </div>
             </nav>
             
             <div class="auth-buttons">
-                <a href="#" class="btn-login">Log In</a>
-                <a href="#" class="btn-signup">Sign Up Free</a>
+                <a href="#login" class="btn-login" data-auth="login">Log In</a>
+                <a href="#signup" class="btn-signup" data-auth="signup">Sign Up Free</a>
             </div>
             
-            <button class="mobile-menu-btn" id="mobile-menu-btn">
+            <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -61,8 +65,8 @@
                 </p>
 
                 <div class="hero-toggle" id="hero-toggle">
-                    <button class="toggle-btn active" data-type="hiring">I'm Hiring</button>
-                    <button class="toggle-btn" data-type="freelancing">I'm Freelancing</button>
+                    <button type="button" class="toggle-btn active" data-type="hiring">I'm Hiring</button>
+                    <button type="button" class="toggle-btn" data-type="freelancing">I'm Freelancing</button>
                 </div>
 
                 <div class="search-container">
@@ -70,17 +74,17 @@
                         <span class="search-icon">🔍</span>
                         <input type="text" id="hero-search" placeholder="Search skills — React, Figma, Python...">
                     </div>
-                    <button class="btn-search">Find Talent</button>
+                    <button type="button" class="btn-search" id="btn-search">Find Talent</button>
                 </div>
 
                 <div class="popular-tags">
                     <span class="tags-label">Popular:</span>
-                    <a href="#" class="tag">React Developer</a>
-                    <a href="#" class="tag">UI Designer</a>
-                    <a href="#" class="tag">Python Expert</a>
-                    <a href="#" class="tag">Content Writer</a>
-                    <a href="#" class="tag">Mobile App Dev</a>
-                    <a href="#" class="tag">Logo Designer</a>
+                    <a href="#hero" class="tag">React Developer</a>
+                    <a href="#hero" class="tag">UI Designer</a>
+                    <a href="#hero" class="tag">Python Expert</a>
+                    <a href="#hero" class="tag">Content Writer</a>
+                    <a href="#hero" class="tag">Mobile App Dev</a>
+                    <a href="#hero" class="tag">Logo Designer</a>
                 </div>
             </div>
         </section>
@@ -427,6 +431,8 @@
 
     <!-- Modals (All Categories / Coming Soon) -->
     <div id="modal-container"></div>
+    <!-- Toast Popup Notifications -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
     <!-- JavaScript Files -->
  <script src="js/data.js"></script>
