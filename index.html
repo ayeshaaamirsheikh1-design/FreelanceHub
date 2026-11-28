@@ -96,18 +96,18 @@
 
                 <!-- ===== Person 3 ===== -->
 
+<!-- Process Steps (Person 3) -->
 <section id="process-steps" class="how" aria-labelledby="how-title">
   <div class="p3-container">
+    <p class="p3-eyebrow">Simple process</p>
     <h2 id="how-title" class="p3-title">How FreelanceHub works</h2>
-    <p class="p3-lead">From posting a job to paying for finished work, in four steps.</p>
 
-    <div class="accordion" data-accordion>
-      <div class="acc-item is-open">
+    <div class="steps" data-accordion>
+      <div class="acc-item">
         <h3>
-          <button class="acc-trigger" id="acc-btn-1" aria-expanded="true" aria-controls="acc-panel-1">
-            <span class="acc-num">1</span>
-            <span class="acc-label">Post your project</span>
-            <span class="acc-icon" aria-hidden="true"></span>
+          <button class="acc-trigger" id="acc-btn-1" aria-expanded="false" aria-controls="acc-panel-1">
+            <span class="acc-num">01</span>
+            <span class="acc-label">Post a Job</span>
           </button>
         </h3>
         <div class="acc-panel" id="acc-panel-1" role="region" aria-labelledby="acc-btn-1">
@@ -118,22 +118,20 @@
       <div class="acc-item">
         <h3>
           <button class="acc-trigger" id="acc-btn-2" aria-expanded="false" aria-controls="acc-panel-2">
-            <span class="acc-num">2</span>
-            <span class="acc-label">Review proposals</span>
-            <span class="acc-icon" aria-hidden="true"></span>
+            <span class="acc-num">02</span>
+            <span class="acc-label">Review Proposals</span>
           </button>
         </h3>
         <div class="acc-panel" id="acc-panel-2" role="region" aria-labelledby="acc-btn-2">
-          <div class="acc-inner"><p>Freelancers send offers. Compare portfolios, ratings, and prices, then message the ones you like.</p></div>
+          <div class="acc-inner"><p>Freelancers send offers within hours. Compare portfolios, ratings, and prices, then message the ones you like.</p></div>
         </div>
       </div>
 
       <div class="acc-item">
         <h3>
           <button class="acc-trigger" id="acc-btn-3" aria-expanded="false" aria-controls="acc-panel-3">
-            <span class="acc-num">3</span>
-            <span class="acc-label">Hire and collaborate</span>
-            <span class="acc-icon" aria-hidden="true"></span>
+            <span class="acc-num">03</span>
+            <span class="acc-label">Hire &amp; Collaborate</span>
           </button>
         </h3>
         <div class="acc-panel" id="acc-panel-3" role="region" aria-labelledby="acc-btn-3">
@@ -144,9 +142,8 @@
       <div class="acc-item">
         <h3>
           <button class="acc-trigger" id="acc-btn-4" aria-expanded="false" aria-controls="acc-panel-4">
-            <span class="acc-num">4</span>
-            <span class="acc-label">Approve and pay</span>
-            <span class="acc-icon" aria-hidden="true"></span>
+            <span class="acc-num">04</span>
+            <span class="acc-label">Pay Securely</span>
           </button>
         </h3>
         <div class="acc-panel" id="acc-panel-4" role="region" aria-labelledby="acc-btn-4">
@@ -157,34 +154,149 @@
   </div>
 </section>
 
-<section id="client-freelancer" class="audience" aria-labelledby="aud-title">
+<!-- Client vs Freelancer (Person 3) -->
+<section id="client-freelancer" class="audience" aria-label="For clients and for freelancers">
   <div class="p3-container">
-    <h2 id="aud-title" class="p3-title">Two ways to use FreelanceHub</h2>
     <div class="aud-grid">
       <article class="aud-card aud-client">
-        <h3>I need work done</h3>
-        <p>Find skilled people for one-off tasks or long-term projects, and pay only when you approve the result.</p>
+        <div class="aud-emoji" aria-hidden="true">🏢</div>
+        <h3>For Clients</h3>
+        <p>Access 2M+ pre-vetted freelancers. Post a project in minutes and hire with confidence.</p>
         <ul>
-          <li>Post a project for free</li>
-          <li>Get proposals within hours</li>
-          <li>Pay securely by milestone</li>
+          <li>Free to post jobs</li>
+          <li>No hiring fees</li>
+          <li>Secure milestone payments</li>
+          <li>24/7 support</li>
         </ul>
-        <a class="p3-btn p3-btn-solid" href="#">Hire a freelancer</a>
+        <button type="button" class="p3-btn p3-btn-outline" data-open-modal="post-job">Post a Job →</button>
       </article>
 
       <article class="aud-card aud-freelancer">
-        <h3>I want to find work</h3>
-        <p>Build a profile, bid on projects that fit your skills, and get paid on time for what you deliver.</p>
+        <div class="aud-emoji" aria-hidden="true">🧑‍💻</div>
+        <h3>For Freelancers</h3>
+        <p>Find high-paying projects that match your skills. Get paid on time — every time.</p>
         <ul>
-          <li>Create a profile in minutes</li>
-          <li>Choose the projects you want</li>
-          <li>Keep what you earn, minus a small fee</li>
+          <li>Free to join &amp; bid</li>
+          <li>Set your own rates</li>
+          <li>Guaranteed payments</li>
+          <li>Profile visibility boost</li>
         </ul>
-        <a class="p3-btn p3-btn-outline" href="#">Start freelancing</a>
+        <button type="button" class="p3-btn p3-btn-solid" data-open-modal="find-work">Start Earning →</button>
       </article>
     </div>
   </div>
 </section>
+
+<!-- ===== Person 3 modals ===== -->
+
+<!-- Post a Job modal: 3 steps -->
+<div class="p3-modal" id="modal-post-job" role="dialog" aria-modal="true" aria-labelledby="pj-title" hidden>
+  <div class="p3-modal-backdrop" data-close-modal></div>
+  <div class="p3-modal-box">
+    <div class="p3-modal-head">
+      <h2 id="pj-title">Post a Job</h2>
+      <button type="button" class="p3-modal-close" aria-label="Close" data-close-modal>&times;</button>
+    </div>
+
+    <div id="pj-main">
+      <ol class="pj-tabs" aria-label="Progress">
+        <li class="is-active">Job Details</li>
+        <li>Budget &amp; Timeline</li>
+        <li>Review</li>
+      </ol>
+
+      <form id="pj-form" novalidate>
+        <!-- Step 1 -->
+        <div class="pj-step" data-step="1">
+          <div class="p3-field">
+            <label for="pj-job-title">Job Title</label>
+            <input id="pj-job-title" type="text" maxlength="80" placeholder="e.g. Senior React Developer Needed">
+            <p class="p3-error" hidden></p>
+          </div>
+          <div class="p3-field">
+            <label for="pj-category">Category</label>
+            <select id="pj-category">
+              <option value="">Select a category...</option>
+              <option>Web Development</option>
+              <option>UI/UX Design</option>
+              <option>Mobile Apps</option>
+              <option>Content Writing</option>
+              <option>Data Science</option>
+              <option>Video Editing</option>
+              <option>Cybersecurity</option>
+              <option>AI / ML</option>
+            </select>
+            <p class="p3-error" hidden></p>
+          </div>
+          <div class="p3-field">
+            <label for="pj-desc">Description</label>
+            <textarea id="pj-desc" rows="4" placeholder="Describe what you need..."></textarea>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="pj-step" data-step="2" hidden>
+          <div class="p3-field">
+            <span class="p3-label" id="pj-type-label">Budget type</span>
+            <div class="pj-seg" role="radiogroup" aria-labelledby="pj-type-label">
+              <button type="button" role="radio" aria-checked="true" data-type="fixed">Fixed price</button>
+              <button type="button" role="radio" aria-checked="false" data-type="hourly">Hourly rate</button>
+            </div>
+          </div>
+          <div class="p3-field">
+            <label for="pj-budget" id="pj-budget-label">Budget</label>
+            <div class="pj-money"><span aria-hidden="true">₹</span><input id="pj-budget" type="number" min="1" inputmode="numeric" placeholder="e.g. 50000"></div>
+            <p class="p3-error" hidden></p>
+          </div>
+          <div class="p3-field">
+            <label for="pj-timeline">Timeline</label>
+            <select id="pj-timeline">
+              <option>Less than 1 week</option>
+              <option>1–2 weeks</option>
+              <option>2–4 weeks</option>
+              <option>1–3 months</option>
+              <option>3+ months</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="pj-step" data-step="3" hidden>
+          <dl class="pj-review" id="pj-review"></dl>
+        </div>
+
+        <div class="pj-actions">
+          <button type="button" class="p3-btn p3-btn-ghost" id="pj-back" hidden>Back</button>
+          <button type="submit" class="p3-btn p3-btn-primary" id="pj-next">Continue →</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Shown after the job is posted -->
+    <div class="pj-success" id="pj-success" hidden>
+      <div class="pj-success-icon" aria-hidden="true">✓</div>
+      <h3>Your job is live</h3>
+      <p>Freelancers can now see it and send proposals. You'll find it at the top of the Find Work list.</p>
+      <button type="button" class="p3-btn p3-btn-primary" data-close-modal>Done</button>
+    </div>
+  </div>
+</div>
+
+<!-- Find Work modal: job list is filled in by js/accordion.js -->
+<div class="p3-modal p3-modal-wide" id="modal-find-work" role="dialog" aria-modal="true" aria-labelledby="fw-title" hidden>
+  <div class="p3-modal-backdrop" data-close-modal></div>
+  <div class="p3-modal-box">
+    <div class="p3-modal-head">
+      <h2 id="fw-title">Find Work</h2>
+      <button type="button" class="p3-modal-close" aria-label="Close" data-close-modal>&times;</button>
+    </div>
+    <div class="fw-list" id="fw-list"></div>
+    <div class="fw-foot">
+      <p>Don't see the right project? Post your own and attract clients.</p>
+      <button type="button" class="p3-btn p3-btn-primary" data-open-modal="post-job">Post a Job →</button>
+    </div>
+  </div>
+</div>
         
         <!-- Image Cluster & Stats (Person 4) -->
         <section id="stats" class="container">
