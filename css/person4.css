@@ -411,3 +411,11 @@
         grid-column: 1 / -1;
     }
 }
+/* Person 4 visibility test */
+#trust-section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 1;
+}
